@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm HackerG 👋
 
-<!--
-**HackerG3121/HackerG3121** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cyber Security Student | Ethical Hacking Learner | Developer
 
-Here are some ideas to get you started:
+I am a passionate student focused on cybersecurity, ethical hacking, and practical software development.
+I enjoy building security-focused projects, learning Linux, exploring networks, and improving my coding skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- Cybersecurity learning and research
+- Ethical hacking practice
+- Python and C programming
+- Linux and terminal tools
+- Web and app project building
+
+### Tech Stack
+- Python
+- C
+- HTML
+- CSS
+- JavaScript
+- Linux
+- Git & GitHub
+- Kali Linux
+- Termux
+
+### Currently Learning
+- Web security
+- Network security
+- Bug bounty basics
+- Android security
+- Tool building for cybersecurity
+
+### Featured Goals
+- Build useful security tools
+- Publish more open-source projects
+- Improve coding and problem-solving
+- Share learning through GitHub
+
+### Connect
+- GitHub: @HackerG3121
+- Focus: Cybersecurity | Development | Open Source
